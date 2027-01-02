@@ -30,6 +30,7 @@ export const m = {
   Contest_Admin: '比赛管理',
   Contest_List: '比赛列表',
   Create_Contest: '创建比赛',
+  Contest_Signup: '校赛报名',
   Discussion: '讨论管理',
   Discussion_Admin: '讨论管理',
   Home_Page: '主页',

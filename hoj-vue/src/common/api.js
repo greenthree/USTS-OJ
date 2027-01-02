@@ -1340,6 +1340,27 @@ const ojApi = {
     return ajax("/api/msg/clean", 'delete', {
       params
     });
+  },
+
+  // 校赛报名接口
+  getContestSignupConfig() {
+    return ajax('/api/contest-signup/config', 'get')
+  },
+  getMyContestSignup() {
+    return ajax('/api/contest-signup/me', 'get')
+  },
+  submitContestSignup(data) {
+    return ajax('/api/contest-signup', 'post', {
+      data
+    })
+  },
+  updateContestSignup(data) {
+    return ajax('/api/contest-signup', 'put', {
+      data
+    })
+  },
+  cancelContestSignup() {
+    return ajax('/api/contest-signup', 'delete')
   }
 
 }
@@ -1949,6 +1970,19 @@ const adminApi = {
     return ajax("/api/admin/discussion-report", 'put', {
       data
     })
+  },
+  admin_getContestSignupList(params) {
+    params = utils.filterEmptyValue(params || {})
+    return ajax('/api/admin/contest-signup/list', 'get', {
+      params
+    })
+  },
+  admin_exportContestSignupCsv(contestKey) {
+    let url = '/api/admin/contest-signup/export'
+    if (contestKey) {
+      url += '?contestKey=' + encodeURIComponent(contestKey)
+    }
+    return utils.downloadFile(url)
   }
 }
 

@@ -22,7 +22,8 @@ const rootState = {
     projectUrl:'#',
     openPublicDiscussion: true,
     openGroupDiscussion: true,
-    openContestComment: true
+    openContestComment: true,
+    openContestSignup: false
   },
   registerTimeOut: 60,
   resetTimeOut: 90,

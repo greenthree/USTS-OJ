@@ -97,6 +97,11 @@
           <el-menu-item index="/admin/contest/create">{{
             $t('m.Create_Contest')
           }}</el-menu-item>
+          <el-menu-item
+            index="/admin/contest/signup"
+            v-if="isSuperAdmin || isMainAdmin"
+            >{{ $t('m.Contest_Signup') }}</el-menu-item
+          >
         </el-submenu>
 
         <el-submenu index="discussion">
@@ -463,6 +468,19 @@
                 $t('m.Create_Contest')
               }}</mu-list-item-title>
             </mu-list-item>
+            <mu-list-item
+              v-if="isSuperAdmin || isMainAdmin"
+              button
+              :ripple="false"
+              slot="nested"
+              to="/admin/contest/signup"
+              @click="opendrawer = !opendrawer"
+              active-class="mobile-menu-active"
+            >
+              <mu-list-item-title>{{
+                $t('m.Contest_Signup')
+              }}</mu-list-item-title>
+            </mu-list-item>
           </mu-list-item>
 
           <mu-list-item
@@ -595,6 +613,7 @@ export default {
     ...mapGetters([
       'userInfo',
       'isSuperAdmin',
+      'isMainAdmin',
       'isProblemAdmin',
       'isAuthenticated',
       'websiteConfig',

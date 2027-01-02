@@ -30,6 +30,7 @@ export const m = {
   Contest_Admin: 'Contest',
   Contest_List: 'Contest List',
   Create_Contest: 'Create Contest',
+  Contest_Signup: 'Contest Signup',
   Discussion: 'Discussion',
   Discussion_Admin: 'Admin Discussion',
   Home_Page: 'Home Page',

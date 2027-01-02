@@ -30,6 +30,7 @@ export const m = {
   NavBar_Problem: 'Problem',
   NavBar_Training: 'Training',
   NavBar_Contest: 'Contest',
+  NavBar_Contest_Signup: 'Contest Signup',
   NavBar_Status: 'Status',
   NavBar_Rank: 'Rank',
   NavBar_ACM_Rank: 'ACM Rank',

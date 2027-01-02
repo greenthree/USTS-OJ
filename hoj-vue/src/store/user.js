@@ -45,6 +45,16 @@ const getters = {
       return false;
     }
   },
+  isMainAdmin: (state, getters) => {
+    if (getters.userInfo.roleList) {
+      return (
+        getters.userInfo.roleList.indexOf(USER_TYPE.SUPER_ADMIN) != -1 ||
+        getters.userInfo.roleList.indexOf(USER_TYPE.ADMIN) != -1
+      );
+    } else {
+      return false;
+    }
+  },
 }
 
 const mutations = {

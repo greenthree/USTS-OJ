@@ -15,6 +15,7 @@ const Tag= ()=>import('@/views/admin/problem/Tag')
 const ProblemImportAndExport= ()=>import('@/views/admin/problem/ImportAndExport')
 const Contest= ()=>import('@/views/admin/contest/Contest')
 const ContestList= ()=>import('@/views/admin/contest/ContestList')
+const ContestSignupList= ()=>import('@/views/admin/contest/ContestSignupList')
 const Training= ()=>import('@/views/admin/training/Training')
 const TrainingList= ()=>import('@/views/admin/training/TrainingList')
 const TrainingProblemList= ()=>import('@/views/admin/training/TrainingProblemList')
@@ -151,6 +152,12 @@ const adminRoutes= [
           name: 'admin-contest-list',
           component: ContestList,
           meta: { title:'Contest List'}
+        },
+        {
+          path: 'contest/signup',
+          name: 'admin-contest-signup',
+          component: ContestSignupList,
+          meta: { title:'Contest Signup'}
         },
         {
           path: 'contest/:contestId/edit',

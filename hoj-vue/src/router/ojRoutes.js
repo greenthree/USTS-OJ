@@ -7,6 +7,7 @@ import Logout from "@/views/oj/user/Logout.vue"
 import SubmissionList from "@/views/oj/status/SubmissionList.vue"
 import SubmissionDetails from "@/views/oj/status/SubmissionDetails.vue"
 import ContestList from "@/views/oj/contest/ContestList.vue"
+import ContestSignup from "@/views/oj/contest/ContestSignup.vue"
 import Problem from "@/views/oj/problem/Problem.vue"
 import ACMRank from "@/views/oj/rank/ACMRank.vue"
 import OIRank from "@/views/oj/rank/OIRank.vue"
@@ -131,6 +132,12 @@ const ojRoutes = [
     name: 'ContestList',
     component: ContestList,
     meta: { title: 'Contest' }
+  },
+  {
+    path: '/signup',
+    name: 'ContestSignup',
+    component: ContestSignup,
+    meta: { title: 'Contest Signup' }
   },
   {
     path: '/contest/acm-scoreboard/:contestID',
