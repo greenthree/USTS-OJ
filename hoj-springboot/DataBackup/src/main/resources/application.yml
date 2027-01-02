@@ -26,3 +26,13 @@ check-language-config:
       name: PHP
       isSpj: false
       description: PHP 7.2.24
+
+# 校赛报名配置（支持环境变量覆盖；起止时间格式：yyyy-MM-dd HH:mm:ss，留空表示不限制对应起止时间）
+contest-signup:
+  contest-key: ${CONTEST_SIGNUP_KEY:usts-2027}
+  title: ${CONTEST_SIGNUP_TITLE:苏州科技大学程序设计校赛报名}
+  enabled: ${CONTEST_SIGNUP_ENABLED:true}
+  start-time: ${CONTEST_SIGNUP_START_TIME:}
+  end-time: ${CONTEST_SIGNUP_END_TIME:}
+  time-zone: ${CONTEST_SIGNUP_TIMEZONE:Asia/Shanghai}
+

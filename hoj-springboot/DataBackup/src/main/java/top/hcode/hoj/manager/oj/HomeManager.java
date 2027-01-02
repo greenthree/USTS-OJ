@@ -11,6 +11,7 @@ import org.apache.shiro.SecurityUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 import org.springframework.util.CollectionUtils;
+import top.hcode.hoj.config.ContestSignupConfig;
 import top.hcode.hoj.config.NacosSwitchConfig;
 import top.hcode.hoj.config.SwitchConfig;
 import top.hcode.hoj.config.WebConfig;
@@ -65,6 +66,9 @@ public class HomeManager {
 
     @Autowired
     private NacosSwitchConfig nacosSwitchConfig;
+
+    @Autowired(required = false)
+    private ContestSignupConfig contestSignupConfig;
 
     private final static String SUBMISSION_STATISTICS_KEY = "home_submission_statistics";
 
@@ -169,6 +173,7 @@ public class HomeManager {
                 .put("openPublicDiscussion", switchConfig.getOpenPublicDiscussion())
                 .put("openGroupDiscussion", switchConfig.getOpenGroupDiscussion())
                 .put("openContestComment", switchConfig.getOpenContestComment())
+                .put("openContestSignup", contestSignupConfig != null && contestSignupConfig.isNavVisible())
                 .map();
     }
 
